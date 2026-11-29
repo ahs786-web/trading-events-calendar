@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T13:52:21.956430+00:00",
+  "generated_at": "2026-11-29T13:57:07.110192+00:00",
   "feed_status": "ok",
   "timezone": "Europe/London",
   "events": [
@@ -94,60 +94,6 @@
       "confirmed": false
     },
     {
-      "datetime_london": "2026-11-23T14:45:00+00:00",
-      "all_day": false,
-      "category": "macro",
-      "impact": "medium",
-      "title": "Flash Manufacturing PMI",
-      "detail": "forecast 54.5 / previous 56.0",
-      "confirmed": true
-    },
-    {
-      "datetime_london": "2026-11-23T14:45:00+00:00",
-      "all_day": false,
-      "category": "macro",
-      "impact": "medium",
-      "title": "Flash Services PMI",
-      "detail": "forecast 55.6 / previous 57.9",
-      "confirmed": true
-    },
-    {
-      "datetime_london": "2026-11-24T15:00:00+00:00",
-      "all_day": false,
-      "category": "macro",
-      "impact": "medium",
-      "title": "CB Consumer Confidence",
-      "detail": "forecast 92.4 / previous 91.7",
-      "confirmed": true
-    },
-    {
-      "datetime_london": "2026-11-25T13:30:00+00:00",
-      "all_day": false,
-      "category": "macro",
-      "impact": "high",
-      "title": "Core PCE Price Index m/m",
-      "detail": "forecast 0.3% / previous 0.3%",
-      "confirmed": true
-    },
-    {
-      "datetime_london": "2026-11-25T13:30:00+00:00",
-      "all_day": false,
-      "category": "macro",
-      "impact": "medium",
-      "title": "Prelim GDP Price Index q/q",
-      "detail": "forecast 2.3% / previous 2.3%",
-      "confirmed": true
-    },
-    {
-      "datetime_london": "2026-11-25T13:30:00+00:00",
-      "all_day": false,
-      "category": "macro",
-      "impact": "high",
-      "title": "Prelim GDP q/q",
-      "detail": "forecast 3.5% / previous 3.4%",
-      "confirmed": true
-    },
-    {
       "datetime_london": "2026-11-30T00:00:00+00:00",
       "all_day": true,
       "category": "period_end",
@@ -157,12 +103,75 @@
       "confirmed": true
     },
     {
+      "datetime_london": "2026-12-01T15:00:00+00:00",
+      "all_day": false,
+      "category": "macro",
+      "impact": "medium",
+      "title": "ISM Manufacturing PMI",
+      "detail": "forecast 55.2 / previous 55.5",
+      "confirmed": true
+    },
+    {
+      "datetime_london": "2026-12-01T15:00:00+00:00",
+      "all_day": false,
+      "category": "macro",
+      "impact": "medium",
+      "title": "JOLTS Job Openings",
+      "detail": "forecast 7.49M / previous 7.52M",
+      "confirmed": true
+    },
+    {
+      "datetime_london": "2026-12-03T15:00:00+00:00",
+      "all_day": false,
+      "category": "macro",
+      "impact": "medium",
+      "title": "ISM Services PMI",
+      "detail": "forecast 54.6 / previous 54.5",
+      "confirmed": true
+    },
+    {
       "datetime_london": "2026-12-04T13:30:00+00:00",
       "all_day": false,
       "category": "macro",
       "impact": "high",
-      "title": "Jobs report (NFP)",
-      "detail": "November 2026 data · official BLS schedule",
+      "title": "Average Hourly Earnings m/m",
+      "detail": "forecast 0.3% / previous 0.4%",
+      "confirmed": true
+    },
+    {
+      "datetime_london": "2026-12-04T13:30:00+00:00",
+      "all_day": false,
+      "category": "macro",
+      "impact": "high",
+      "title": "Non-Farm Employment Change",
+      "detail": "forecast 92K / previous 165K",
+      "confirmed": true
+    },
+    {
+      "datetime_london": "2026-12-04T13:30:00+00:00",
+      "all_day": false,
+      "category": "macro",
+      "impact": "high",
+      "title": "Unemployment Rate",
+      "detail": "forecast 4.1% / previous 4.1%",
+      "confirmed": true
+    },
+    {
+      "datetime_london": "2026-12-04T15:00:00+00:00",
+      "all_day": false,
+      "category": "macro",
+      "impact": "medium",
+      "title": "Prelim UoM Consumer Sentiment",
+      "detail": "forecast 53.1 / previous 51.0",
+      "confirmed": true
+    },
+    {
+      "datetime_london": "2026-12-04T15:00:00+00:00",
+      "all_day": false,
+      "category": "macro",
+      "impact": "medium",
+      "title": "Prelim UoM Inflation Expectations",
+      "detail": "previous 4.3%",
       "confirmed": true
     },
     {
@@ -1561,7 +1570,7 @@
       "confirmed": true
     },
     {
-      "datetime_london": "2029-11-27T00:00:00+00:00",
+      "datetime_london": "2029-11-28T00:00:00+00:00",
       "all_day": true,
       "category": "period_end",
       "impact": "structural",
