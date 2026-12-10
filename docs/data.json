@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T18:41:04.979512+00:00",
+  "generated_at": "2026-12-10T20:33:50.990491+00:00",
   "feed_status": "ok",
   "timezone": "Europe/London",
   "events": [
@@ -9,6 +9,15 @@
       "category": "earnings",
       "impact": "high",
       "title": "NVDA earnings (AMC)",
+      "detail": "estimated — verify against IR · source: earnings.yaml",
+      "confirmed": false
+    },
+    {
+      "datetime_london": "2026-10-20T21:30:00+01:00",
+      "all_day": false,
+      "category": "earnings",
+      "impact": "high",
+      "title": "NFLX earnings (AMC)",
       "detail": "estimated — verify against IR · source: earnings.yaml",
       "confirmed": false
     },
@@ -272,15 +281,6 @@
       "title": "US market closed — Martin Luther King Jr. Day",
       "detail": "NYSE full-day closure",
       "confirmed": true
-    },
-    {
-      "datetime_london": "2027-01-19T00:00:00+00:00",
-      "all_day": true,
-      "category": "earnings",
-      "impact": "high",
-      "title": "NFLX earnings (time TBD)",
-      "detail": "estimated — verify against IR · source: nasdaq calendar (estimate)",
-      "confirmed": false
     },
     {
       "datetime_london": "2027-01-20T00:00:00+00:00",
