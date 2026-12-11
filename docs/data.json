@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T20:33:50.990491+00:00",
+  "generated_at": "2026-12-11T21:42:00.339984+00:00",
   "feed_status": "ok",
   "timezone": "Europe/London",
   "events": [
@@ -1570,7 +1570,7 @@
       "confirmed": true
     },
     {
-      "datetime_london": "2029-12-07T00:00:00+00:00",
+      "datetime_london": "2029-12-10T00:00:00+00:00",
       "all_day": true,
       "category": "quarter_end",
       "impact": "structural",
