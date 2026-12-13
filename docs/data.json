@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T20:23:58.584660+00:00",
+  "generated_at": "2026-12-13T19:42:41.087235+00:00",
   "feed_status": "ok",
   "timezone": "Europe/London",
   "events": [
@@ -94,93 +94,12 @@
       "confirmed": false
     },
     {
-      "datetime_london": "2026-12-08T14:30:00+00:00",
-      "all_day": false,
-      "category": "macro",
-      "impact": "medium",
-      "title": "Treasury Sec Bessent Speaks",
-      "detail": "",
-      "confirmed": true
-    },
-    {
-      "datetime_london": "2026-12-09T19:00:00+00:00",
+      "datetime_london": "2026-12-15T13:30:00+00:00",
       "all_day": false,
       "category": "macro",
       "impact": "high",
-      "title": "FOMC Economic Projections",
-      "detail": "",
-      "confirmed": true
-    },
-    {
-      "datetime_london": "2026-12-09T19:00:00+00:00",
-      "all_day": false,
-      "category": "macro",
-      "impact": "high",
-      "title": "FOMC Statement",
-      "detail": "",
-      "confirmed": true
-    },
-    {
-      "datetime_london": "2026-12-09T19:00:00+00:00",
-      "all_day": false,
-      "category": "macro",
-      "impact": "high",
-      "title": "Federal Funds Rate",
-      "detail": "forecast 4.25% / previous 4.00%",
-      "confirmed": true
-    },
-    {
-      "datetime_london": "2026-12-09T19:30:00+00:00",
-      "all_day": false,
-      "category": "macro",
-      "impact": "high",
-      "title": "FOMC Press Conference",
-      "detail": "",
-      "confirmed": true
-    },
-    {
-      "datetime_london": "2026-12-10T13:30:00+00:00",
-      "all_day": false,
-      "category": "macro",
-      "impact": "high",
-      "title": "CPI m/m",
-      "detail": "forecast -0.1% / previous 0.4%",
-      "confirmed": true
-    },
-    {
-      "datetime_london": "2026-12-10T13:30:00+00:00",
-      "all_day": false,
-      "category": "macro",
-      "impact": "high",
-      "title": "CPI y/y",
-      "detail": "forecast 3.7% / previous 3.7%",
-      "confirmed": true
-    },
-    {
-      "datetime_london": "2026-12-10T13:30:00+00:00",
-      "all_day": false,
-      "category": "macro",
-      "impact": "high",
-      "title": "Core CPI m/m",
+      "title": "Core PPI m/m",
       "detail": "forecast 0.2% / previous 0.3%",
-      "confirmed": true
-    },
-    {
-      "datetime_london": "2026-12-10T13:30:00+00:00",
-      "all_day": false,
-      "category": "macro",
-      "impact": "high",
-      "title": "Core CPI y/y",
-      "detail": "forecast 2.9% / previous 2.6%",
-      "confirmed": true
-    },
-    {
-      "datetime_london": "2026-12-11T19:00:00+00:00",
-      "all_day": false,
-      "category": "macro",
-      "impact": "medium",
-      "title": "FOMC Member Waller Speaks",
-      "detail": "",
       "confirmed": true
     },
     {
@@ -188,8 +107,8 @@
       "all_day": false,
       "category": "macro",
       "impact": "high",
-      "title": "PPI release",
-      "detail": "November 2026 data · official BLS schedule",
+      "title": "PPI m/m",
+      "detail": "forecast -0.2% / previous 0.3%",
       "confirmed": true
     },
     {
@@ -202,12 +121,57 @@
       "confirmed": true
     },
     {
+      "datetime_london": "2026-12-16T13:30:00+00:00",
+      "all_day": false,
+      "category": "macro",
+      "impact": "high",
+      "title": "Core Retail Sales m/m",
+      "detail": "forecast -0.1% / previous 0.6%",
+      "confirmed": true
+    },
+    {
+      "datetime_london": "2026-12-16T13:30:00+00:00",
+      "all_day": false,
+      "category": "macro",
+      "impact": "high",
+      "title": "Retail Sales m/m",
+      "detail": "forecast 0.0% / previous 0.2%",
+      "confirmed": true
+    },
+    {
+      "datetime_london": "2026-12-17T13:30:00+00:00",
+      "all_day": false,
+      "category": "macro",
+      "impact": "medium",
+      "title": "Philly Fed Manufacturing Index",
+      "detail": "forecast 11.8 / previous 6.3",
+      "confirmed": true
+    },
+    {
       "datetime_london": "2026-12-18T00:00:00+00:00",
       "all_day": true,
       "category": "opex_quarterly",
       "impact": "structural",
       "title": "Quarterly OPEX / triple witching",
       "detail": "third Friday",
+      "confirmed": true
+    },
+    {
+      "datetime_london": "2026-12-18T15:00:00+00:00",
+      "all_day": false,
+      "category": "macro",
+      "impact": "medium",
+      "title": "Revised UoM Consumer Sentiment",
+      "detail": "forecast 55.8 / previous 55.7",
+      "confirmed": true
+    },
+    {
+      "datetime_london": "2026-12-18T15:00:00+00:00",
+      "all_day": false,
+      "category": "macro",
+      "impact": "medium",
+      "title": "Revised UoM Inflation Expectations",
+      "detail": "previous 3.5%",
       "confirmed": true
     },
     {
@@ -1570,7 +1534,7 @@
       "confirmed": true
     },
     {
-      "datetime_london": "2029-12-11T00:00:00+00:00",
+      "datetime_london": "2029-12-12T00:00:00+00:00",
       "all_day": true,
       "category": "quarter_end",
       "impact": "structural",
