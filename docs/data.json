@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T15:47:29.382044+00:00",
+  "generated_at": "2026-12-17T11:26:20.931944+00:00",
   "feed_status": "ok",
   "timezone": "Europe/London",
   "events": [
@@ -9,6 +9,15 @@
       "category": "earnings",
       "impact": "high",
       "title": "NVDA earnings (AMC)",
+      "detail": "estimated — verify against IR · source: earnings.yaml",
+      "confirmed": false
+    },
+    {
+      "datetime_london": "2026-10-20T21:30:00+01:00",
+      "all_day": false,
+      "category": "earnings",
+      "impact": "high",
+      "title": "NFLX earnings (AMC)",
       "detail": "estimated — verify against IR · source: earnings.yaml",
       "confirmed": false
     },
@@ -100,15 +109,6 @@
       "impact": "high",
       "title": "PPI m/m",
       "detail": "forecast -0.1% / previous 0.3%",
-      "confirmed": true
-    },
-    {
-      "datetime_london": "2026-12-16T00:00:00+00:00",
-      "all_day": true,
-      "category": "vix_expiry",
-      "impact": "structural",
-      "title": "VIX monthly expiry",
-      "detail": "30 days before next month's third Friday",
       "confirmed": true
     },
     {
@@ -245,15 +245,6 @@
       "title": "VIX monthly expiry",
       "detail": "30 days before next month's third Friday",
       "confirmed": true
-    },
-    {
-      "datetime_london": "2027-01-21T21:30:00+00:00",
-      "all_day": false,
-      "category": "earnings",
-      "impact": "high",
-      "title": "NFLX earnings (AMC)",
-      "detail": "estimated — verify against IR · source: nasdaq calendar (estimate)",
-      "confirmed": false
     },
     {
       "datetime_london": "2027-01-27T19:00:00+00:00",
