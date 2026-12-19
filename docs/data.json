@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T10:56:11.289242+00:00",
+  "generated_at": "2026-12-19T10:27:36.142942+00:00",
   "feed_status": "ok",
   "timezone": "Europe/London",
   "events": [
@@ -136,15 +136,6 @@
       "impact": "medium",
       "title": "Philly Fed Manufacturing Index",
       "detail": "forecast 12.3 / previous 6.3",
-      "confirmed": true
-    },
-    {
-      "datetime_london": "2026-12-18T00:00:00+00:00",
-      "all_day": true,
-      "category": "opex_quarterly",
-      "impact": "structural",
-      "title": "Quarterly OPEX / triple witching",
-      "detail": "third Friday",
       "confirmed": true
     },
     {
@@ -1525,7 +1516,7 @@
       "confirmed": true
     },
     {
-      "datetime_london": "2029-12-17T00:00:00+00:00",
+      "datetime_london": "2029-12-18T00:00:00+00:00",
       "all_day": true,
       "category": "quarter_end",
       "impact": "structural",
