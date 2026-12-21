@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T10:34:53.518362+00:00",
+  "generated_at": "2026-12-21T12:34:36.804111+00:00",
   "feed_status": "ok",
   "timezone": "Europe/London",
   "events": [
@@ -1473,19 +1473,19 @@
     {
       "datetime_london": "2029-12-19T00:00:00+00:00",
       "all_day": true,
-      "category": "quarter_end",
-      "impact": "structural",
-      "title": "Quarter-end (Q4 2029)",
-      "detail": "last trading session of the quarter",
-      "confirmed": true
-    },
-    {
-      "datetime_london": "2029-12-19T00:00:00+00:00",
-      "all_day": true,
       "category": "vix_expiry",
       "impact": "structural",
       "title": "VIX monthly expiry",
       "detail": "30 days before next month's third Friday",
+      "confirmed": true
+    },
+    {
+      "datetime_london": "2029-12-20T00:00:00+00:00",
+      "all_day": true,
+      "category": "quarter_end",
+      "impact": "structural",
+      "title": "Quarter-end (Q4 2029)",
+      "detail": "last trading session of the quarter",
       "confirmed": true
     },
     {
