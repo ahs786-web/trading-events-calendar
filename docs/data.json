@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T12:06:45.099658+00:00",
+  "generated_at": "2026-12-25T11:55:42.393410+00:00",
   "feed_status": "ok",
   "timezone": "Europe/London",
   "events": [
@@ -127,15 +127,6 @@
       "impact": "high",
       "title": "Final GDP q/q",
       "detail": "forecast 4.3% / previous 4.3%",
-      "confirmed": true
-    },
-    {
-      "datetime_london": "2026-12-24T00:00:00+00:00",
-      "all_day": true,
-      "category": "early_close",
-      "impact": "structural",
-      "title": "US market half day — Christmas Eve",
-      "detail": "Early close 13:00 ET / 18:00 London — thin, often rangebound",
       "confirmed": true
     },
     {
@@ -1482,6 +1473,15 @@
     {
       "datetime_london": "2029-12-21T00:00:00+00:00",
       "all_day": true,
+      "category": "opex_quarterly",
+      "impact": "structural",
+      "title": "Quarterly OPEX / triple witching",
+      "detail": "third Friday",
+      "confirmed": true
+    },
+    {
+      "datetime_london": "2029-12-24T00:00:00+00:00",
+      "all_day": true,
       "category": "quarter_end",
       "impact": "structural",
       "title": "Quarter-end (Q4 2029)",
@@ -1489,12 +1489,12 @@
       "confirmed": true
     },
     {
-      "datetime_london": "2029-12-21T00:00:00+00:00",
+      "datetime_london": "2029-12-24T00:00:00+00:00",
       "all_day": true,
-      "category": "opex_quarterly",
+      "category": "early_close",
       "impact": "structural",
-      "title": "Quarterly OPEX / triple witching",
-      "detail": "third Friday",
+      "title": "US market half day — Christmas Eve",
+      "detail": "Early close 13:00 ET / 18:00 London — thin, often rangebound",
       "confirmed": true
     },
     {
